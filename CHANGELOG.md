@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-28
+
+- [fix] Avoid calling a stale Jump `PWD` hook when the `jump` executable is unavailable during `__z_cd`.
+
 ## 2026-11-16
 
 - [maintenance] Version tests verify semantic version formatting without pinning release numbers.
