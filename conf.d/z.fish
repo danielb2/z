@@ -59,7 +59,7 @@ if test -z "$Z_CMD"
     set -U Z_CMD z
 end
 
-set -g Z_VERSION 3.1.0
+set -g Z_VERSION 3.1.1
 
 set -U ZO_CMD "$Z_CMD"o
 
